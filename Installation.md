@@ -1,0 +1,2 @@
+- Download a release from [ReviTab/releases](https://github.com/giobel/ReviTab/releases)
+- Extract the content to: %AppData%\Autodesk\Revit\AddIns\20xx
