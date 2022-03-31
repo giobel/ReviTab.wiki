@@ -1,7 +1,7 @@
 [Home](home)
-- Installation
+- [Installation](Installation)
 
-- Documentation
+- [Documentation](Documentation)
   - [Express](Express)
   - [Mongoose](Mongoose)
   - [Seeding](Seeding)
