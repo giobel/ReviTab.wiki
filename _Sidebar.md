@@ -2,8 +2,8 @@
 - [Installation](Installation)
 
 - [Documentation](Documentation)
-  - [Express](Express)
-  - [Mongoose](Mongoose)
-  - [Seeding](Seeding)
-  - [CRUD](Crud)
-  - [HTML](Html)
+  - [Views](Views)
+  - [Sheet Revision](Revision)
+  - [TextNotes and LineStyles](TextLinesStyles)
+  - [Update Status](UpdateStatus)
+  - [ExcelLink](ExcelLink)
